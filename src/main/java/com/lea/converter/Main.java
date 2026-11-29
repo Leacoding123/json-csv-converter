@@ -1,7 +1,16 @@
 package com.lea.converter;
 
+/**
+ * 
+ * Main
+ * Entry point of the JSON CSV converter
+ */
 public class Main {
 
+    /**
+     * Starts the application 
+     * @param args command-line arguments 
+     */
     public static void main(String[] args) {
 
         if (args.length != 3) {

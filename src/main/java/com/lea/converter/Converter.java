@@ -18,11 +18,22 @@ import java.util.Map;
 import java.util.logging.Logger;
 import java.util.logging.Level;
 
+/**
+ * Converter
+ * Class providing conversion methods betweeen JSON and CSV file formats.
+ */
+
 public class Converter {
 
     private static final Logger LOGGER =
         Logger.getLogger(Converter.class.getName());
 
+    /**
+    * Converts a JSON file into a CSV file. 
+    * @param jsonFile path to the input JSON file 
+    * @param csvFile path to the output CSV file 
+    * @throws Exception if the conversion fails 
+    */
     public static void jsonToCsv(String jsonFile, String csvFile) throws Exception {
 
         try {
@@ -73,7 +84,12 @@ public class Converter {
             throw e; 
         }
     } 
-
+    /**
+    * Converts a CSV file into a JSON file 
+    * @param csvFile path to the input CSV file 
+    * @param jsonFile path to the output JSON file 
+    * @throws Exception if the conversion fails 
+    */
     public static void csvToJson(String csvFile, String jsonFile) throws Exception {
 
         try { 
